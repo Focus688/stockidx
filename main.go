@@ -3,6 +3,7 @@
 package main
 
 import (
+	"context"
 	"fmt"
 	"os"
 
@@ -13,7 +14,7 @@ import (
 
 func main() {
 	targets := getTargets()
-	indices, errs := sina.FetchMany(targets)
+	indices, errs := sina.FetchMany(context.Background(), sina.DefaultClient, targets)
 	for _, err := range errs {
 		fmt.Fprintf(os.Stderr, "⚠️  %v\n", err)
 	}
