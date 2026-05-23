@@ -1,0 +1,7 @@
+/stockidx
+/stockidx-linux
+/stockidx-mac
+*.swp
+.DS_Store
+.idea/
+.vscode/
